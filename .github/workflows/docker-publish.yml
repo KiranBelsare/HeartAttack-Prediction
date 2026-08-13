@@ -28,4 +28,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: janhavi2006/heart-disease-predictor:latest
+          tags: ${{ vars.DOCKERHUB_USERNAME }}/heart-disease-predictor:latest
